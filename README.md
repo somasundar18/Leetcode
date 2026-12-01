@@ -48,6 +48,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1480-running-sum-of-1d-array](https://github.com/somasundar18/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/somasundar18/Leetcode/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/somasundar18/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [2951-find-the-peaks](https://github.com/somasundar18/Leetcode/tree/main/2951-find-the-peaks/) | Easy |
 | [3285-find-indices-of-stable-mountains](https://github.com/somasundar18/Leetcode/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/somasundar18/Leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/somasundar18/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -278,6 +279,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0845-longest-mountain-in-array](https://github.com/somasundar18/Leetcode/tree/main/0845-longest-mountain-in-array/) | Medium |
+| [2951-find-the-peaks](https://github.com/somasundar18/Leetcode/tree/main/2951-find-the-peaks/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
