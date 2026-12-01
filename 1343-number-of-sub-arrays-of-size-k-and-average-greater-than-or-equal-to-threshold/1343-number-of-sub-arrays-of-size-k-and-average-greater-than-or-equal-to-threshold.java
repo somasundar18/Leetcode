@@ -5,7 +5,9 @@ class Solution {
             cs += arr[i];
         }
         int cnt = 0;
-        if(cs / k >= threshold) cnt++;
+        if(cs / k >= threshold){
+            cnt++;
+        }
         for(int i = k; i < arr.length; i++){
             cs += arr[i] - arr[i - k];
             if(cs / k >= threshold) cnt++;
