@@ -54,6 +54,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1207-unique-number-of-occurrences](https://github.com/somasundar18/Leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/somasundar18/Leetcode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1394-find-lucky-integer-in-an-array](https://github.com/somasundar18/Leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/somasundar18/Leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/somasundar18/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/somasundar18/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/somasundar18/Leetcode/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
