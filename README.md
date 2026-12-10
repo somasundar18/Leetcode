@@ -130,6 +130,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0003-longest-substring-without-repeating-characters](https://github.com/somasundar18/Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/somasundar18/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0165-compare-version-numbers](https://github.com/somasundar18/Leetcode/tree/main/0165-compare-version-numbers/) | Medium |
+| [0171-excel-sheet-column-number](https://github.com/somasundar18/Leetcode/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0299-bulls-and-cows](https://github.com/somasundar18/Leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0344-reverse-string](https://github.com/somasundar18/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/somasundar18/Leetcode/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
@@ -165,6 +166,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0048-rotate-image](https://github.com/somasundar18/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/somasundar18/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/somasundar18/Leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0171-excel-sheet-column-number](https://github.com/somasundar18/Leetcode/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/somasundar18/Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0263-ugly-number](https://github.com/somasundar18/Leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/somasundar18/Leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
