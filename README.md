@@ -369,6 +369,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0701-insert-into-a-binary-search-tree](https://github.com/somasundar18/Leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/somasundar18/Leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/somasundar18/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/somasundar18/Leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/somasundar18/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -387,6 +388,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0530-minimum-absolute-difference-in-bst](https://github.com/somasundar18/Leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/somasundar18/Leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/somasundar18/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/somasundar18/Leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/somasundar18/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -407,6 +409,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0701-insert-into-a-binary-search-tree](https://github.com/somasundar18/Leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/somasundar18/Leetcode/tree/main/0872-leaf-similar-trees/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/somasundar18/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/somasundar18/Leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/somasundar18/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -420,6 +423,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0104-maximum-depth-of-binary-tree](https://github.com/somasundar18/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/somasundar18/Leetcode/tree/main/0226-invert-binary-tree/) | Easy |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/somasundar18/Leetcode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
+| [0993-cousins-in-binary-tree](https://github.com/somasundar18/Leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
