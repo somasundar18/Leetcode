@@ -150,6 +150,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/somasundar18/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/somasundar18/Leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/somasundar18/Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/somasundar18/Leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/somasundar18/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/somasundar18/Leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
