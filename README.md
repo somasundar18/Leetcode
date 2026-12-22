@@ -58,6 +58,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/somasundar18/Leetcode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/somasundar18/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/somasundar18/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/somasundar18/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/somasundar18/Leetcode/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/somasundar18/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2951-find-the-peaks](https://github.com/somasundar18/Leetcode/tree/main/2951-find-the-peaks/) | Easy |
@@ -111,6 +112,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0876-middle-of-the-linked-list](https://github.com/somasundar18/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/somasundar18/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/somasundar18/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/somasundar18/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/somasundar18/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2697-lexicographically-smallest-palindrome](https://github.com/somasundar18/Leetcode/tree/main/2697-lexicographically-smallest-palindrome/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/somasundar18/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -149,6 +151,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/somasundar18/Leetcode/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/somasundar18/Leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/somasundar18/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/somasundar18/Leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2697-lexicographically-smallest-palindrome](https://github.com/somasundar18/Leetcode/tree/main/2697-lexicographically-smallest-palindrome/) | Easy |
 | [3174-clear-digits](https://github.com/somasundar18/Leetcode/tree/main/3174-clear-digits/) | Easy |
