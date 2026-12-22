@@ -84,6 +84,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1207-unique-number-of-occurrences](https://github.com/somasundar18/Leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/somasundar18/Leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/somasundar18/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -127,6 +128,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0905-sort-array-by-parity](https://github.com/somasundar18/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/somasundar18/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/somasundar18/Leetcode/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -151,6 +153,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [2697-lexicographically-smallest-palindrome](https://github.com/somasundar18/Leetcode/tree/main/2697-lexicographically-smallest-palindrome/) | Easy |
 | [3174-clear-digits](https://github.com/somasundar18/Leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/somasundar18/Leetcode/tree/main/3216-lexicographically-smallest-string-after-a-swap/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -205,6 +208,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0451-sort-characters-by-frequency](https://github.com/somasundar18/Leetcode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1394-find-lucky-integer-in-an-array](https://github.com/somasundar18/Leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -289,6 +293,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0738-monotone-increasing-digits](https://github.com/somasundar18/Leetcode/tree/main/0738-monotone-increasing-digits/) | Medium |
 | [2697-lexicographically-smallest-palindrome](https://github.com/somasundar18/Leetcode/tree/main/2697-lexicographically-smallest-palindrome/) | Easy |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/somasundar18/Leetcode/tree/main/3216-lexicographically-smallest-string-after-a-swap/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
