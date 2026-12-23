@@ -63,6 +63,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [2574-left-and-right-sum-differences](https://github.com/somasundar18/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2951-find-the-peaks](https://github.com/somasundar18/Leetcode/tree/main/2951-find-the-peaks/) | Easy |
 | [3285-find-indices-of-stable-mountains](https://github.com/somasundar18/Leetcode/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/somasundar18/Leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/somasundar18/Leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/somasundar18/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/somasundar18/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -85,6 +86,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [1207-unique-number-of-occurrences](https://github.com/somasundar18/Leetcode/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/somasundar18/Leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/somasundar18/Leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/somasundar18/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/somasundar18/Leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 ## Two Pointers
@@ -234,6 +236,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | [0206-reverse-linked-list](https://github.com/somasundar18/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/somasundar18/Leetcode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/somasundar18/Leetcode/tree/main/0509-fibonacci-number/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/somasundar18/Leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -332,6 +335,7 @@ My daily LeetCode solutions and DSA practice in Java.
 | ------- | ------- |
 | [0845-longest-mountain-in-array](https://github.com/somasundar18/Leetcode/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [2951-find-the-peaks](https://github.com/somasundar18/Leetcode/tree/main/2951-find-the-peaks/) | Easy |
+| [3483-unique-3-digit-even-numbers](https://github.com/somasundar18/Leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
